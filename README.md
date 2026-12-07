@@ -40,6 +40,9 @@ while True:
     s.send("Acknowledgement Recived".encode())
 
 ```
+
+<img width="1920" height="1080" alt="595171451-0458b995-911b-4cab-8d9a-ac9120b7d230" src="https://github.com/user-attachments/assets/1e6089f3-ab70-498c-891d-aa4879d7aaee" />
+
 ## OUTPUT
 
 <img width="812" height="235" alt="595172035-a57628df-6bf8-4662-813a-2ede2c9e6363" src="https://github.com/user-attachments/assets/ccb5d45b-98cd-4543-81be-011639f08f4e" />
